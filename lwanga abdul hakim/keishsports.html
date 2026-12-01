@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KEISH SPORTS — premium sportswear and athletic essentials">
+  <title>KEISH SPORTS </title>
+  <link rel="icon" href="./logo.png">
+
+  <style>
+    :root {
+      --red: #c90010;
+      --dark: #090909;
+      --light: #f4f4f4;
+      --white: #ffffff;
+      --green: #25d366;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #111111;
+      background: var(--light);
+    }
+
+    header {
+      height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 5%;
+      background: var(--dark);
+    }
+
+    .brand img {
+      display: block;
+      width: 250px;
+      max-height: 70px;
+      object-fit: contain;
+    }
+
+    nav a {
+      margin-left: 24px;
+      color: var(--white);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .hero {
+      min-height: 440px;
+      display: flex;
+      align-items: center;
+      padding: 60px 8%;
+      color: var(--white);
+      background:
+        linear-gradient(90deg, rgba(0, 0, 0, 0.92), rgba(0, 0, 0, 0.25)),
+        url("./logo.png") right center / contain no-repeat,
+        var(--dark);
+    }
+
+    .hero-content {
+      max-width: 620px;
+    }
+
+    .hero h1 {
+      margin-bottom: 18px;
+      font-size: clamp(42px, 8vw, 72px);
+      line-height: 1;
+    }
+
+    .hero p {
+      max-width: 520px;
+      margin-bottom: 25px;
+      font-size: 20px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 15px 24px;
+      border-radius: 4px;
+      color: var(--white);
+      background: var(--red);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .products {
+      max-width: 1200px;
+      margin: auto;
+      padding: 55px 20px;
+    }
+
+    .products h2,
+    .payment h2 {
+      margin-bottom: 25px;
+      font-size: 34px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .product {
+      overflow: hidden;
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .product-image img {
+      height: 100%;
+      width:  100%;
+      display: block;
+      place-items: center;
+      color: #777777;
+      background: #dddddd;
+    }
+
+    .product-info {
+      padding: 18px;
+    }
+
+    .price {
+      margin-top: 8px;
+      color: var(--red);
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .payment {
+      max-width: 1200px;
+      margin: 0 auto 55px;
+      padding: 35px 20px;
+      border-radius: 8px;
+      background: var(--white);
+    }
+
+    .payment ol {
+      padding-left: 22px;
+      line-height: 1.8;
+    }
+
+    .payment strong {
+      color: var(--red);
+    }
+
+    .whatsapp-button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 20px;
+      border-radius: 5px;
+      color: var(--white);
+      background: var(--green);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    footer {
+      padding: 32px;
+      text-align: center;
+      color: var(--white);
+      background: var(--dark);
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px 20px;
+      margin-top: 18px;
+    }
+
+    .contact-links a {
+      color: var(--white);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .contact-links address {
+      width: 100%;
+      margin-top: 8px;
+      font-style: normal;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        height: 76px;
+      }
+
+      .brand img {
+        width: 190px;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .hero {
+        min-height: 380px;
+        padding: 40px 20px;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.78)),
+          url("./logo.png") center / contain no-repeat,
+          var(--dark);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="KEISH SPORTS home">
+      <img src="pic24.jpeg" " alt="KEISH SPORTS logo">
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="#shop">Shop</a>
+      <a href="#payment">Payment</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>You don't need more shirts,You need more jerseys.</h1>
+        <p>Premium sportswear and athletic essentials for every athlete.</p>
+        <a class="button" href="#shop">Shop Now</a>
+      </div>
+    </section>
+
+    <section class="products" id="shop">
+      <h2>Featured Products</h2>
+
+      <div class="product-grid">
+        <article class="product">
+//          <div class="product-image"><img src="45.jpeg" alt="sports jersey"></div>
+          <div class="product-info">
+            <h3>Sports Jersey</h3>
+            <p class="price">UGX 50,000</p>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-image"><img src="pic40.jpg" alt="training shorts"></div>
+          <div class="product-info">
+            <h3>Training Shorts</h3>
+            <p class="price">UGX 25,000</p>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-image"><img src="pic41.jpg" alt="football boots></div>
+          <div class="product-info">
+            <h3> Football Boots</h3>
+            <p class="price">UGX 150,000</p>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-image"><img src="42.jpg" alt="sports Ball"></div>
+          <div class="product-info">
+            <h3>Sports Ball</h3>
+            <p class="price">UGX 80,000</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="payment" id="payment">
+      <h2>How to Pay</h2>
+
+      <ol>
+        <li>Choose your product and confirm the size, quantity and price.</li>
+        <li>Send us a WhatsApp message before making payment.</li>
+        <li>Send payment by mobile money to <strong>+256 702 002 353</strong>.</li>
+        <li>Enter the displayed product or order amount correctly.</li>
+        <li>Confirm that the recipient number is <strong>+256 702 002 353</strong> before submitting.</li>
+        <li>Send your payment confirmation screenshot and delivery address on WhatsApp.</li>
+        <li>Wait for KEISH SPORTS to confirm your order.</li>
+      </ol>
+
+      <a
+        class="whatsapp-button"
+        href="https://wa.me/256702002353"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Order and Send Payment Confirmation
+      </a>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>© 2026 KEISH SPORTS</p>
+
+    <div class="contact-links">
+      <a href="tel:+256702002353">Call: +256 702 002 353</a>
+
+      <a
+        href="https://wa.me/256702002353"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        WhatsApp: +256 702 002 353
+      </a>
+
+      <a
+        href="https://instagram.com/keishsports 16"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Instagram: @keishsports 16
+      </a>
+
+      <a
+        href="https://www.tiktok.com/@keishsports"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        TikTok: @keishsports
+      </a>
+
+      <address>Address: Nyuba Kubya</address>
+    </div>
+  </footer>
+</body>
+</html>
